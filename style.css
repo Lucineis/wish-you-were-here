@@ -57,7 +57,7 @@ h1{font-size:clamp(3.2rem,16vw,7.2rem);line-height:.92;color:#fff3dc;margin-bott
 #say{margin:20px auto 0;text-align:center;font-size:1.2rem;min-height:3.4em}#say .btn{margin-top:.7rem}
 body.dim{--dim:1}body:after{content:"";position:fixed;inset:0;background:#02030b;opacity:0;pointer-events:none;transition:opacity 1.6s;z-index:5}body.dim:after{opacity:.72}
 /* deck plan */
-.ship{margin-top:30px}.hull{background:#e9d6b2;border-radius:46% 46% 26px 26px/70px 70px 26px 26px;padding:52px 14px 20px;box-shadow:inset 0 0 0 6px #a8322f,0 20px 50px #0009;color:var(--ink);position:relative}
+.plan{margin-top:30px}.hull{background:#e9d6b2;border-radius:46% 46% 26px 26px/70px 70px 26px 26px;padding:52px 14px 20px;box-shadow:inset 0 0 0 6px #a8322f,0 20px 50px #0009;color:var(--ink);position:relative}
 .stack{display:flex;gap:14px;justify-content:center;margin-bottom:-8px}.stack i{width:42px;height:76px;background:linear-gradient(#1a0a10 0 20px,#a8322f 20px);border-radius:8px 8px 0 0}
 .deck{border-top:4px solid #a8322f;padding:12px 0 14px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.deck h3{grid-column:1/-1;margin:0;font:400 1.15rem T;color:#7a1a26}
 .room{border:0;padding:0;background:var(--wine);border-radius:12px;overflow:hidden;color:#fff;text-align:left;box-shadow:0 0 0 4px #b88738,0 0 18px #ffb84a77}.room.only{grid-column:1/-1}
