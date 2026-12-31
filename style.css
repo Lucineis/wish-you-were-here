@@ -133,3 +133,7 @@ dialog{background:#24101b;color:#f6ebd7}.dbody h3,.sheet b{color:#ffc46b}.dbody 
 /* pictures start at the top, so nobody loses his hair */
 .x{float:none;display:block;margin:10px 10px -58px auto}.dhead,.rpic{margin-top:0}.art img{object-position:50% 0}.dhead .art{height:min(64vh,560px)}
 @media(min-width:760px){.dhead .art{height:min(76vh,720px)}}
+/* open him up: two halves slide apart */
+.art .two{clip-path:inset(0 50% 0 50%);transition:clip-path .9s cubic-bezier(.7,0,.2,1)}.openup .two{clip-path:inset(0)}
+.art{isolation:isolate}.dhead .art:after{content:"";position:absolute;top:0;bottom:0;left:50%;width:4px;translate:-2px 0;background:#ffd98a;box-shadow:0 0 26px 8px #ffb347;opacity:0;z-index:2}.openup .art:after{animation:crack .9s}@keyframes crack{20%{opacity:1}100%{opacity:0;scale:14 1}}
+.peel{display:none;padding:14px 20px 0}.has .peel{display:block}.peel .btn{border:0}.dhead .peel p{padding:0;margin:.7rem 0 0;font:400 1.05rem/1.8 H;color:var(--c)}.peel p:empty{display:none}

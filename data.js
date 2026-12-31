@@ -114,3 +114,18 @@ window.MOODS=[
 ["Make me laugh",["evan","boone","hamish"]],["Make me cry",["nico","zeke","varga"]],["Scare me",["ren","lyle","mateo"]],
 ["Lock me in",["keir","evan"]],["Boss me around",["lyle","varga","mateo"]],["Be sweet to me",["hamish","boone","zeke"]],["I want the weirdest one",["boone","varga","ren"]]
 ];
+
+// THE SECOND PICTURE (img/men/<id>-2.jpg): what the button says, and what you read once it's open. No picture, no button.
+window.INSIDE={
+keir:["Open him up","Don't put your hand in. The lamp's been lit for nine hundred years, and he's never told anybody who it's for."],
+varga:["Open the little door","It gains when you walk in. And before you ask, the fourth hand's under the sheet."],
+nico:["Wait for him to die","There he goes. Give it forty seconds."],
+hamish:["Meet the Wee Man","He's peckish. Mind your fingers."],
+zeke:["Turn him all the way up","It's NOT a loose wire."],
+mateo:["See what answered","He's sorry about the eyes. They're all happy to see you."],
+ren:["Take off the blindfold","All of them are him. All of them picked you."],
+boone:["Look in the closet","You looked. Now you've got to be real nice about it."],
+evan:["See his real face","He was hoping you wouldn't. He's a bit shy."],
+lyle:["Pull the cork","That one was labeled Joy, a Tuesday."],
+somers:["Let him in","He's only come to see if you're all right."]
+};
