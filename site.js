@@ -78,3 +78,5 @@ eyes.forEach(e=>{const c=(t+e[3])%7,o=calm?1:c<.35?Math.abs(c-.175)/.175:1,r=e[2
 if(!has){grin+=((want||(!calm&&t%11>8.600&&t%11<10.200)?1:0)-grin)*.09;ship(t)}}
 size();addEventListener('resize',size);if(calm)setTimeout(()=>draw(0),300);else{const loop=m=>{if(vis)draw(m);requestAnimationFrame(loop)};requestAnimationFrame(loop);new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(cv)}
 $('.hero').addEventListener('pointerdown',()=>{want=1;setTimeout(()=>want=0,1400)});
+/* links like /wish-you-were-here/#keir open that man's page */
+const route=()=>{const id=location.hash.slice(1);if(id&&by(id)&&(id!=='somers'||store.get('wywh-sat')))man(id)};addEventListener('hashchange',route);route();
