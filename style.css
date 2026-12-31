@@ -130,3 +130,6 @@ dialog::backdrop{background:#0a0206d9}
 #stage{background:#2a1220;color:#f6ebd7}.plaque h3{color:var(--brass)}.btn2{border-color:#e0ab4e;color:#ffd890}
 dialog{background:#24101b;color:#f6ebd7}.dbody h3,.sheet b{color:#ffc46b}.dbody h2{color:var(--brass)!important}.ints li{border-color:#f6ebd722}.ints li:before{color:#ff9fa8}
 .file{background:#33202a;border-color:#8a6a4a}.file dt{color:#e6bd86}.note{color:#a9c4ff}.cloth{background:repeating-linear-gradient(97deg,#5b5264 0 22px,#4a4254 26px 40px,#5b5264 48px),#5b5264;color:#fff}.x{background:var(--brass);color:#2a1218}
+/* pictures start at the top, so nobody loses his hair */
+.x{float:none;display:block;margin:10px 10px -58px auto}.dhead,.rpic{margin-top:0}.art img{object-position:50% 0}.dhead .art{height:min(64vh,560px)}
+@media(min-width:760px){.dhead .art{height:min(76vh,720px)}}
