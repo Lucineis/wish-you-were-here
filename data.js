@@ -119,13 +119,13 @@ window.MOODS=[
 window.INSIDE={
 keir:["Open him up","Don't put your hand in. The lamp's been lit for nine hundred years, and he's never told anybody who it's for."],
 varga:["Open the little door","It gains when you walk in. And before you ask, the fourth hand's under the sheet."],
-nico:["Wait for him to die","There he goes. Give it forty seconds."],
-hamish:["Meet the Wee Man","He's peckish. Mind your fingers."],
-zeke:["Turn him all the way up","It's NOT a loose wire."],
-mateo:["See what answered","He's sorry about the eyes. They're all happy to see you."],
-ren:["Take off the blindfold","All of them are him. All of them picked you."],
-boone:["Look in the closet","You looked. Now you've got to be real nice about it."],
-evan:["See his real face","He was hoping you wouldn't. He's a bit shy."],
-lyle:["Pull the cork","That one was labeled Joy, a Tuesday."],
-somers:["Let him in","He's only come to see if you're all right."]
+nico:["Wait for him to die","There he goes. Give it forty seconds.","Bring him back"],
+hamish:["Meet the Wee Man","He's peckish. Mind your fingers.","Do up his shirt"],
+zeke:["Turn him all the way up","It's NOT a loose wire.","Turn him back down"],
+mateo:["See what answered","He's sorry about the eyes. They're all happy to see you.","Cover his eyes"],
+ren:["Take off the blindfold","All of them are him. All of them picked you.","Tie it back on"],
+boone:["Look in the closet","You looked. Now you've got to be real nice about it.","Shut the closet"],
+evan:["See his real face","He was hoping you wouldn't. He's a bit shy.","Pretend you didn't see"],
+lyle:["Pull the cork","That one was labeled Joy, a Tuesday.","Cork him"],
+somers:["Let him in","He's only come to see if you're all right.","Say good night"]
 };
