@@ -177,3 +177,5 @@ dialog{background:#24101b;color:#f6ebd7}.dbody h3,.sheet b{color:#ffc46b}.dbody 
 .plate>span:last-child{position:relative;z-index:1;margin-top:5px}
 /* painted rooms */
 .win img,.rpic img{object-position:50% 12%}.rpic{aspect-ratio:3/2}.room{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch}
+/* nobody gets left in the corner: short last rows sit in the middle */
+@media(min-width:760px){.cards{display:flex;flex-wrap:wrap;justify-content:center}.cards .card{flex:0 1 calc((100% - 56px)/3);min-width:300px}}
