@@ -175,3 +175,5 @@ dialog{background:#24101b;color:#f6ebd7}.dbody h3,.sheet b{color:#ffc46b}.dbody 
 .dish{position:relative}.dish:has(img),.plate.last .dish:has(img){width:124px;height:124px;background:none;box-shadow:0 0 0 2px var(--c,#7a8299),0 0 18px -2px var(--c,#7a8299),0 8px 16px #000a}.dish:has(img) svg{display:none}.dish img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border-radius:50%;display:block}
 @media(min-width:760px){.dish:has(img),.plate.last .dish:has(img){width:138px;height:138px}}
 .plate>span:last-child{position:relative;z-index:1;margin-top:5px}
+/* painted rooms */
+.win img,.rpic img{object-position:50% 12%}.rpic{aspect-ratio:3/2}.room{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch}
