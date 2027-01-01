@@ -129,3 +129,6 @@ evan:["See his real face","He was hoping you wouldn't. He's a bit shy.","Pretend
 lyle:["Pull the cork","That one was labeled Joy, a Tuesday.","Cork him"],
 somers:["Let him in","He's only come to see if you're all right.","Say good night"]
 };
+
+// PAINTED WALLS: ids with pictures in img/frames (see walls.css)
+window.WALLS=["keir","varga","nico","hamish","zeke","mateo","ren","boone"];
