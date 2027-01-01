@@ -42,3 +42,15 @@
 .f-mateo{--f1:url(img/frames/mateo-top.webp);--f2:url(img/frames/mateo-mid.webp);--f3:url(img/frames/mateo-bot.webp);--wall:#0e0806;--t:0.651;--open:.41;--sill:.54}
 .f-ren{--f1:url(img/frames/ren-top.webp);--f2:url(img/frames/ren-mid.webp);--f3:url(img/frames/ren-bot.webp);--wall:#0d0a0b;--t:0.613;--open:.38;--sill:.54}
 .f-boone{--f1:url(img/frames/boone-top.webp);--f2:url(img/frames/boone-mid.webp);--f3:url(img/frames/boone-bot.webp);--wall:#0c0a06;--t:0.612;--open:.42;--sill:.54}
+
+/* crisp painted walls for big screens, phones keep the small ones */
+@media(min-width:1000px){
+.f-keir{--f1:url(img/frames/keir-top-xl.webp);--f2:url(img/frames/keir-mid-xl.webp);--f3:url(img/frames/keir-bot-xl.webp)}
+.f-varga{--f1:url(img/frames/varga-top-xl.webp);--f2:url(img/frames/varga-mid-xl.webp);--f3:url(img/frames/varga-bot-xl.webp)}
+.f-nico{--f1:url(img/frames/nico-top-xl.webp);--f2:url(img/frames/nico-mid-xl.webp);--f3:url(img/frames/nico-bot-xl.webp)}
+.f-hamish{--f1:url(img/frames/hamish-top-xl.webp);--f2:url(img/frames/hamish-mid-xl.webp);--f3:url(img/frames/hamish-bot-xl.webp)}
+.f-zeke{--f1:url(img/frames/zeke-top-xl.webp);--f2:url(img/frames/zeke-mid-xl.webp);--f3:url(img/frames/zeke-bot-xl.webp)}
+.f-mateo{--f1:url(img/frames/mateo-top-xl.webp);--f2:url(img/frames/mateo-mid-xl.webp);--f3:url(img/frames/mateo-bot-xl.webp)}
+.f-ren{--f1:url(img/frames/ren-top-xl.webp);--f2:url(img/frames/ren-mid-xl.webp);--f3:url(img/frames/ren-bot-xl.webp)}
+.f-boone{--f1:url(img/frames/boone-top-xl.webp);--f2:url(img/frames/boone-mid-xl.webp);--f3:url(img/frames/boone-bot-xl.webp)}
+}
