@@ -54,3 +54,6 @@
 .f-ren{--f1:url(img/frames/ren-top-xl.webp);--f2:url(img/frames/ren-mid-xl.webp);--f3:url(img/frames/ren-bot-xl.webp)}
 .f-boone{--f1:url(img/frames/boone-top-xl.webp);--f2:url(img/frames/boone-mid-xl.webp);--f3:url(img/frames/boone-bot-xl.webp)}
 }
+
+/* the painted walls melt into the dark at the sides */
+@media(min-width:1100px){.framed.framed.framed{background:linear-gradient(90deg,var(--wall) calc(50% - var(--fw)/2),transparent calc(50% - var(--fw)/2 + 6rem),transparent calc(50% + var(--fw)/2 - 6rem),var(--wall) calc(50% + var(--fw)/2)) 0 0/100% 100% no-repeat,var(--f3) 50% 100%/var(--fw) auto no-repeat,var(--f1) 50% 0/var(--fw) auto no-repeat,var(--f2) 50% calc(var(--fw)*var(--t))/var(--fw) auto repeat-y,var(--wall)}}
